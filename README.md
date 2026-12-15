@@ -6,7 +6,6 @@ blinks, follows your cursor with its eyes, and its hair blows in the wind, stran
 Plain HTML + CSS + JavaScript on a `<canvas>`. No libraries, no build step, no install, no
 server, and **your photo never leaves your computer**.
 
-Follow [@aiwithaarzoo](https://www.instagram.com/aiwithaarzoo/) on Instagram for more AI builds like this.
 
 ---
 
